@@ -1,0 +1,6 @@
+Fuel,CV_MJ_per_kg,Cost_INR_per_tonne,CO2_kg_per_GJ,Quality_score
+Coal,25.5,10500,93,9.0
+PetCoke,30.2,12500,95,9.2
+Biomass,16.8,6000,15,7.5
+RDF,18.5,5500,25,7.8
+TyreChips,28.0,8000,60,8.5
