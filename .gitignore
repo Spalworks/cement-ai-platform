@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtualenv
+venv/
+env/
+.venv/
+
+# FastAPI / Logs
+*.log
+*.pid
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configs
+.idea/
+.vscode/
+
+# Jupyter / Model artifacts
+.ipynb_checkpoints/
+*.onnx
+*.model
+*.bst
+*.h5
+*.sav
+*.pkl
+
+# Cache
+*.cache/
+
+# Build & Python packaging
+build/
+dist/
+*.egg-info/
+
+# local environment configs
+.env
+*.local
+*.credentials
+*.json
+
