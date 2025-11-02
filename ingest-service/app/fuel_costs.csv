@@ -1,0 +1,6 @@
+Fuel,Cost_per_GJ,CO2_per_GJ,Quality,base_cost_t,transport_t,handling_t,avail_idx,scarcity_mult
+Coal,410.0,,,9000,800,200,0.9,1.025
+PetCoke,495.0,,,12000,1200,300,0.6,1.1
+Biomass,427.0,,,4500,1200,400,0.8,1.05
+RDF,492.71,,,3500,1500,500,0.7,1.075
+TyreChips,290.71,,,6000,1000,400,0.6,1.1
